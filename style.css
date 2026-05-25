@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;700&display=swap');
+
+body, body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, black, #3a0303, #5c0606);
+  font-family: "Grenze Gotisch", serif;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.search-text {
+  padding: 15px 30px;
+  border-radius: 25px;
+  outline: none;
+  width: 60%;
+  max-width: 400px;
+  background-color: rgba(92, 6, 6, 0.7);
+  font-family: "Grenze Gotisch", serif;
+  color: white;
+  border: 2px solid white;
+  margin-left: 100px;
+}
+
+.search-text::placeholder {
+  font-family: "Grenze Gotisch", serif;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+
+img {
+  border: 2px solid white;
+  max-width: 100%;
+  height: auto;
+}
+
+.vitrine {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 40px;
+}
+
+.conteudo-produto {
+  display: flex;
+  align-items: stretch;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.caixa-texto {
+  background: rgba(92, 6, 6, 0.7);
+  width: 200px;
+  height: auto;
+  border-radius: 9px;
+  padding: 15px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 2px solid white;
+}
+
+button {
+  background: #5c0606;
+  border-radius: 9px;
+  border: 2px solid white;
+  height: 35px;
+  width: 180px;
+  font-family: 'Grenze Gotisch', serif;
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: white;
+  color: #5c0606;
+}
+
+h3, p {
+  font-family: 'Grenze Gotisch', serif;
+  font-weight: bold;
+  margin: 5px 0;
+  color: white;
+}
+.conteudo-produto-vestido{
+  
+}
